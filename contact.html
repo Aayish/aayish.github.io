@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - ShifaSystems</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+    }
+
+    .mobile-menu {
+      display: none;
+    }
+
+    .mobile-menu.active {
+      display: block;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white border-b border-gray-200">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="index.html" class="flex items-center gap-2">
+          <div class="flex items-center justify-center w-10 h-10 bg-blue-600 rounded-lg">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-white">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+            </svg>
+          </div>
+          <span class="text-xl md:text-2xl font-semibold text-gray-900">ShifaSystems</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="index.html" class="text-base text-gray-600 hover:text-blue-600 transition-colors">Home</a>
+          <a href="products.html" class="text-base text-gray-600 hover:text-blue-600 transition-colors">Products</a>
+          <a href="about.html" class="text-base text-gray-600 hover:text-blue-600 transition-colors">About</a>
+          <a href="contact.html" class="text-base text-blue-600 font-medium transition-colors">Contact</a>
+          <a href="contact.html" class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors bg-blue-600 text-white hover:bg-blue-700 h-10 px-4 py-2">Get Started</a>
+        </nav>
+
+        <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-600" aria-label="Toggle menu">
+          <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="6" y2="6"></line>
+            <line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+          <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 hidden">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <nav id="mobile-menu" class="mobile-menu md:hidden py-4 border-t border-gray-200">
+        <a href="index.html" class="block py-3 text-base text-gray-600 transition-colors">Home</a>
+        <a href="products.html" class="block py-3 text-base text-gray-600 transition-colors">Products</a>
+        <a href="about.html" class="block py-3 text-base text-gray-600 transition-colors">About</a>
+        <a href="contact.html" class="block py-3 text-base text-blue-600 font-medium transition-colors">Contact</a>
+        <a href="contact.html" class="inline-flex items-center justify-center rounded-md text-sm font-medium bg-blue-600 text-white hover:bg-blue-700 h-10 px-4 py-2 w-full mt-4">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1">
+    
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-blue-600 to-blue-800 text-white py-16 md:py-24">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6">Get in Touch</h1>
+          <p class="text-xl text-blue-100 mb-8">
+            Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="py-16 md:py-24">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+          
+          <!-- Contact Form -->
+          <div>
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">Send us a Message</h2>
+            
+            <form id="contact-form" class="space-y-6">
+              <div id="form-content">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div>
+                    <label for="firstName" class="block text-sm font-medium text-gray-700 mb-2">First Name *</label>
+                    <input type="text" id="firstName" name="firstName" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all">
+                  </div>
+                  <div>
+                    <label for="lastName" class="block text-sm font-medium text-gray-700 mb-2">Last Name *</label>
+                    <input type="text" id="lastName" name="lastName" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all">
+                  </div>
+                </div>
+
+                <div>
+                  <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address *</label>
+                  <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all">
+                </div>
+
+                <div>
+                  <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+92 XXX XXXXXXX" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all">
+                </div>
+
+                <div>
+                  <label for="organization" class="block text-sm font-medium text-gray-700 mb-2">Clinic/Hospital Name</label>
+                  <input type="text" id="organization" name="organization" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all">
+                </div>
+
+                <div>
+                  <label for="interest" class="block text-sm font-medium text-gray-700 mb-2">I'm interested in *</label>
+                  <select id="interest" name="interest" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all bg-white">
+                    <option value="">Select an option</option>
+                    <option value="clinic-management">Complete Clinic Management System</option>
+                    <option value="appointment">Appointment Module</option>
+                    <option value="dialysis">Dialysis Module</option>
+                    <option value="eye-specialist">Eye Specialist Module</option>
+                    <option value="demo">Request a Demo</option>
+                    <option value="pricing">Pricing Information</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message *</label>
+                  <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all resize-none"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-blue-600 text-white font-medium py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2">
+                  Send Message
+                </button>
+              </div>
+
+              <!-- Success Message -->
+              <div id="success-message" style="display: none;" class="bg-green-50 border border-green-200 rounded-lg p-6 text-center">
+                <div class="flex items-center justify-center w-16 h-16 bg-green-100 rounded-full mx-auto mb-4">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-green-600">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">Thank you for contacting us!</h3>
+                <p class="text-gray-600">We've received your message and will get back to you shortly.</p>
+              </div>
+            </form>
+          </div>
+
+          <!-- Contact Information -->
+          <div>
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">Contact Information</h2>
+            
+            <div class="bg-blue-50 rounded-lg p-8 mb-8">
+              <div class="space-y-6">
+                <div class="flex items-start gap-4">
+                  <div class="flex items-center justify-center w-12 h-12 bg-blue-600 rounded-lg flex-shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-gray-900 mb-1">Email</h3>
+                    <a href="mailto:info@shifasystems.com" class="text-blue-600 hover:underline">info@shifasystems.com</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white border border-gray-200 rounded-lg p-8 mb-8">
+              <h3 class="font-semibold text-gray-900 mb-4 text-lg">Business Hours</h3>
+              <div class="space-y-2 text-gray-600">
+                <div class="flex justify-between">
+                  <span>Monday - Friday</span>
+                  <span class="font-medium">9:00 AM - 6:00 PM</span>
+                </div>
+                <div class="flex justify-between">
+                  <span>Saturday</span>
+                  <span class="font-medium">10:00 AM - 4:00 PM</span>
+                </div>
+                <div class="flex justify-between">
+                  <span>Sunday</span>
+                  <span class="font-medium">Closed</span>
+                </div>
+              </div>
+              <p class="text-sm text-gray-500 mt-4">Pakistan Standard Time (PKT)</p>
+            </div>
+
+            <div class="bg-gradient-to-br from-blue-600 to-blue-800 rounded-lg p-8 text-white">
+              <h3 class="font-semibold mb-4 text-lg">Need Immediate Assistance?</h3>
+              <p class="text-blue-100 mb-4">
+                For urgent technical support or sales inquiries, please email us directly and we'll respond as quickly as possible.
+              </p>
+              <a href="mailto:info@shifasystems.com" class="inline-flex items-center justify-center bg-white text-blue-600 font-medium py-2 px-6 rounded-lg hover:bg-blue-50 transition-colors">
+                Email Support
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 md:py-24 bg-gray-50">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+          <div class="text-center mb-12">
+            <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>
+            <p class="text-lg text-gray-600">Quick answers to common questions</p>
+          </div>
+
+          <div class="space-y-4">
+            <div class="bg-white rounded-lg border border-gray-200 p-6">
+              <h3 class="font-semibold text-gray-900 mb-2 text-lg">How long does implementation take?</h3>
+              <p class="text-gray-600">Typically, our system can be fully implemented and operational within 2-4 weeks, depending on the size of your facility and specific requirements.</p>
+            </div>
+
+            <div class="bg-white rounded-lg border border-gray-200 p-6">
+              <h3 class="font-semibold text-gray-900 mb-2 text-lg">Do you offer training for staff?</h3>
+              <p class="text-gray-600">Yes! We provide comprehensive training for all staff members, including hands-on sessions and video tutorials. Ongoing support is also available 24/7.</p>
+            </div>
+
+            <div class="bg-white rounded-lg border border-gray-200 p-6">
+              <h3 class="font-semibold text-gray-900 mb-2 text-lg">Is the system available in Urdu?</h3>
+              <p class="text-gray-600">Yes, our system supports both English and Urdu languages, with the ability to switch between them based on user preference.</p>
+            </div>
+
+            <div class="bg-white rounded-lg border border-gray-200 p-6">
+              <h3 class="font-semibold text-gray-900 mb-2 text-lg">What payment methods do you accept?</h3>
+              <p class="text-gray-600">We accept bank transfers, credit/debit cards, JazzCash, EasyPaisa, and offer flexible monthly or annual payment plans.</p>
+            </div>
+
+            <div class="bg-white rounded-lg border border-gray-200 p-6">
+              <h3 class="font-semibold text-gray-900 mb-2 text-lg">Can I try the software before purchasing?</h3>
+              <p class="text-gray-600">Absolutely! We offer personalized demos and a trial period so you can experience the full functionality of our system before making a commitment.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <div class="flex items-center justify-center w-10 h-10 bg-blue-600 rounded-lg">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-white">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+              </svg>
+            </div>
+            <span class="text-xl font-semibold text-white">ShifaSystems</span>
+          </div>
+          <p class="text-sm text-gray-400 mb-4">
+            Transforming healthcare in Pakistan through innovative SaaS solutions. Empowering clinics and hospitals to deliver better patient care.
+          </p>
+          <div class="flex gap-4">
+            <a href="https://linkedin.com" class="text-gray-400 hover:text-blue-500 transition-colors" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect width="4" height="12" x="2" y="9"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="https://twitter.com" class="text-gray-400 hover:text-blue-500 transition-colors" aria-label="Twitter">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-white font-semibold mb-4">Quick Links</h3>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="text-sm hover:text-blue-500 transition-colors">Home</a></li>
+            <li><a href="products.html" class="text-sm hover:text-blue-500 transition-colors">Products</a></li>
+            <li><a href="about.html" class="text-sm hover:text-blue-500 transition-colors">About Us</a></li>
+            <li><a href="contact.html" class="text-sm hover:text-blue-500 transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-white font-semibold mb-4">Our Products</h3>
+          <ul class="space-y-2 text-sm">
+            <li>Clinic Management System</li>
+            <li>Appointment Module</li>
+            <li>Dialysis Module</li>
+            <li>Eye Specialist Module</li>
+            <li>Patient Registration</li>
+            <li>Billing & Reports</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-white font-semibold mb-4">Contact Us</h3>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <a href="mailto:info@shifasystems.com" class="text-sm hover:text-blue-500 transition-colors">info@shifasystems.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+        <p class="text-sm text-gray-400">&copy; <span id="year"></span> ShifaSystems. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

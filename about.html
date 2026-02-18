@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - ShifaSystems</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+    }
+
+    .mobile-menu {
+      display: none;
+    }
+
+    .mobile-menu.active {
+      display: block;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white border-b border-gray-200">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="index.html" class="flex items-center gap-2">
+          <div class="flex items-center justify-center w-10 h-10 bg-blue-600 rounded-lg">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-white">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+            </svg>
+          </div>
+          <span class="text-xl md:text-2xl font-semibold text-gray-900">ShifaSystems</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="index.html" class="text-base text-gray-600 hover:text-blue-600 transition-colors">Home</a>
+          <a href="products.html" class="text-base text-gray-600 hover:text-blue-600 transition-colors">Products</a>
+          <a href="about.html" class="text-base text-blue-600 font-medium transition-colors">About</a>
+          <a href="contact.html" class="text-base text-gray-600 hover:text-blue-600 transition-colors">Contact</a>
+          <a href="contact.html" class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors bg-blue-600 text-white hover:bg-blue-700 h-10 px-4 py-2">Get Started</a>
+        </nav>
+
+        <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-600" aria-label="Toggle menu">
+          <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="6" y2="6"></line>
+            <line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+          <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 hidden">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <nav id="mobile-menu" class="mobile-menu md:hidden py-4 border-t border-gray-200">
+        <a href="index.html" class="block py-3 text-base text-gray-600 transition-colors">Home</a>
+        <a href="products.html" class="block py-3 text-base text-gray-600 transition-colors">Products</a>
+        <a href="about.html" class="block py-3 text-base text-blue-600 font-medium transition-colors">About</a>
+        <a href="contact.html" class="block py-3 text-base text-gray-600 transition-colors">Contact</a>
+        <a href="contact.html" class="inline-flex items-center justify-center rounded-md text-sm font-medium bg-blue-600 text-white hover:bg-blue-700 h-10 px-4 py-2 w-full mt-4">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1">
+    
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-blue-600 to-blue-800 text-white py-16 md:py-24">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6">About ShifaSystems</h1>
+          <p class="text-xl text-blue-100 mb-8">
+            Revolutionizing healthcare delivery in Pakistan through innovative software solutions
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="py-16 md:py-24">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+          <div class="bg-blue-50 rounded-lg p-8 md:p-10">
+            <div class="flex items-center justify-center w-16 h-16 bg-blue-600 rounded-lg mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                <path d="M3 6h18"></path>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+            </div>
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Mission</h2>
+            <p class="text-lg text-gray-600 leading-relaxed">
+              To empower healthcare providers across Pakistan with cutting-edge, affordable, and user-friendly software solutions that improve patient care, streamline operations, and enable data-driven decision making.
+            </p>
+          </div>
+
+          <div class="bg-green-50 rounded-lg p-8 md:p-10">
+            <div class="flex items-center justify-center w-16 h-16 bg-green-600 rounded-lg mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </div>
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Vision</h2>
+            <p class="text-lg text-gray-600 leading-relaxed">
+              To become Pakistan's leading healthcare IT solutions provider, setting the standard for innovation, reliability, and customer satisfaction while contributing to a healthier nation through technology.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="py-16 md:py-24 bg-gray-50">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-8 text-center">Our Story</h2>
+          <div class="prose prose-lg max-w-none text-gray-600">
+            <p class="mb-6">
+              ShifaSystems was founded with a clear purpose: to address the critical gaps in healthcare technology infrastructure across Pakistan. Our founders, with backgrounds in both healthcare and software engineering, witnessed firsthand the challenges faced by medical practitioners in managing their clinics efficiently.
+            </p>
+            <p class="mb-6">
+              We recognized that many healthcare facilities in Pakistan were still relying on paper-based systems or outdated software that wasn't designed for the local context. Language barriers, currency issues, and lack of integration with local payment systems were common pain points.
+            </p>
+            <p class="mb-6">
+              This led to the birth of ShifaSystems - a company dedicated to building healthcare IT solutions specifically tailored for the Pakistani market. Our products are designed with local workflows in mind, support Urdu language where needed, integrate with Pakistani payment systems like JazzCash and EasyPaisa, and comply with local healthcare regulations.
+            </p>
+            <p>
+              Today, we're proud to serve healthcare providers across Pakistan, helping them deliver better patient care while reducing administrative burden and operational costs.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Values -->
+    <section class="py-16 md:py-24">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12 md:mb-16">
+          <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Our Core Values</h2>
+          <p class="text-lg text-gray-600">The principles that guide everything we do</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="text-center">
+            <div class="flex items-center justify-center w-16 h-16 bg-blue-100 rounded-full mx-auto mb-4">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-blue-600">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-2">Security First</h3>
+            <p class="text-gray-600">Patient data protection is our top priority with enterprise-grade security</p>
+          </div>
+
+          <div class="text-center">
+            <div class="flex items-center justify-center w-16 h-16 bg-green-100 rounded-full mx-auto mb-4">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-green-600">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-2">Quality Excellence</h3>
+            <p class="text-gray-600">We deliver reliable, tested, and high-performance solutions</p>
+          </div>
+
+          <div class="text-center">
+            <div class="flex items-center justify-center w-16 h-16 bg-purple-100 rounded-full mx-auto mb-4">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-purple-600">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-2">Customer Focus</h3>
+            <p class="text-gray-600">Your success is our success - we're here to support you 24/7</p>
+          </div>
+
+          <div class="text-center">
+            <div class="flex items-center justify-center w-16 h-16 bg-orange-100 rounded-full mx-auto mb-4">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-orange-600">
+                <path d="M12 2v20M2 12h20"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-2">Innovation</h3>
+            <p class="text-gray-600">Continuously improving and adapting to healthcare industry needs</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-16 md:py-24 bg-blue-50">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12 md:mb-16">
+          <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Why Choose ShifaSystems?</h2>
+          <p class="text-lg text-gray-600">What sets us apart in the healthcare IT industry</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          <div class="bg-white rounded-lg p-8 shadow-md">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="flex items-center justify-center w-12 h-12 bg-blue-100 rounded-lg flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-blue-600">
+                  <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                  <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-900">Built for Pakistan</h3>
+            </div>
+            <p class="text-gray-600">
+              Our solutions are specifically designed for the Pakistani healthcare market with local language support, currency, and payment integrations.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-lg p-8 shadow-md">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="flex items-center justify-center w-12 h-12 bg-green-100 rounded-lg flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-green-600">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 6v6l4 2"></path>
+                </svg>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-900">Quick Implementation</h3>
+            </div>
+            <p class="text-gray-600">
+              Get up and running in days, not months. Our streamlined onboarding process ensures minimal disruption to your practice.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-lg p-8 shadow-md">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="flex items-center justify-center w-12 h-12 bg-purple-100 rounded-lg flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-purple-600">
+                  <line x1="12" x2="12" y1="2" y2="22"></line>
+                  <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                </svg>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-900">Affordable Pricing</h3>
+            </div>
+            <p class="text-gray-600">
+              Transparent, competitive pricing with flexible payment plans that fit your budget. No hidden fees or surprises.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-lg p-8 shadow-md">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="flex items-center justify-center w-12 h-12 bg-orange-100 rounded-lg flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-orange-600">
+                  <path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"></path>
+                </svg>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-900">24/7 Support</h3>
+            </div>
+            <p class="text-gray-600">
+              Dedicated customer support team available round the clock to assist you with any questions or issues.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-lg p-8 shadow-md">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="flex items-center justify-center w-12 h-12 bg-red-100 rounded-lg flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-red-600">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                  <polyline points="7.5 4.21 12 6.81 16.5 4.21"></polyline>
+                  <polyline points="7.5 19.79 7.5 14.6 3 12"></polyline>
+                  <polyline points="21 12 16.5 14.6 16.5 19.79"></polyline>
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                  <line x1="12" x2="12" y1="22.08" y2="12"></line>
+                </svg>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-900">Regular Updates</h3>
+            </div>
+            <p class="text-gray-600">
+              Continuous improvements and new features based on user feedback and industry best practices.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-lg p-8 shadow-md">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="flex items-center justify-center w-12 h-12 bg-indigo-100 rounded-lg flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-600">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-900">Training & Onboarding</h3>
+            </div>
+            <p class="text-gray-600">
+              Comprehensive training programs and resources to ensure your team can use our software effectively from day one.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 md:py-24 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-4">
+          Ready to Transform Your Practice?
+        </h2>
+        <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+          Join the growing number of healthcare providers who trust ShifaSystems
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="contact.html" class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors bg-white text-blue-600 hover:bg-gray-100 h-11 px-8">Get in Touch</a>
+          <a href="products.html" class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors border border-white text-white hover:bg-white/10 h-11 px-8">Explore Products</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <div class="flex items-center justify-center w-10 h-10 bg-blue-600 rounded-lg">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-white">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+              </svg>
+            </div>
+            <span class="text-xl font-semibold text-white">ShifaSystems</span>
+          </div>
+          <p class="text-sm text-gray-400 mb-4">
+            Transforming healthcare in Pakistan through innovative SaaS solutions. Empowering clinics and hospitals to deliver better patient care.
+          </p>
+          <div class="flex gap-4">
+            <a href="https://linkedin.com" class="text-gray-400 hover:text-blue-500 transition-colors" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect width="4" height="12" x="2" y="9"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="https://twitter.com" class="text-gray-400 hover:text-blue-500 transition-colors" aria-label="Twitter">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-white font-semibold mb-4">Quick Links</h3>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="text-sm hover:text-blue-500 transition-colors">Home</a></li>
+            <li><a href="products.html" class="text-sm hover:text-blue-500 transition-colors">Products</a></li>
+            <li><a href="about.html" class="text-sm hover:text-blue-500 transition-colors">About Us</a></li>
+            <li><a href="contact.html" class="text-sm hover:text-blue-500 transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-white font-semibold mb-4">Our Products</h3>
+          <ul class="space-y-2 text-sm">
+            <li>Clinic Management System</li>
+            <li>Appointment Module</li>
+            <li>Dialysis Module</li>
+            <li>Eye Specialist Module</li>
+            <li>Patient Registration</li>
+            <li>Billing & Reports</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-white font-semibold mb-4">Contact Us</h3>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <a href="mailto:info@shifasystems.com" class="text-sm hover:text-blue-500 transition-colors">info@shifasystems.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+        <p class="text-sm text-gray-400">&copy; <span id="year"></span> ShifaSystems. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
